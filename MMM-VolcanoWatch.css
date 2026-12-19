@@ -1,0 +1,22 @@
+.module.MMM-VolcanoWatch > header, .module.MMM-VolcanoWatch > .module-header {display:none !important}
+.vw-panel {max-width:100%;text-align:left;color:#ccc;font:300 16px/1.3 Roboto,Arial,sans-serif;overflow-wrap:anywhere}
+.vw-panel .vw-line {display:flex;justify-content:space-between;align-items:center;gap:12px}
+.vw-panel header {text-align:left;margin-bottom:7px}
+.vw-meta {white-space:pre;font-variant-numeric:tabular-nums}
+.vw-name {font-size:22px;color:white}
+.vw-country {color:#bbb}
+.vw-level {text-align:right;flex-shrink:0;border-left:1px solid #444;padding-left:14px}
+.vw-label {font-size:12px;text-transform:uppercase;letter-spacing:1px;color:#aaa}
+.vw-value {font-size:20px;color:white}
+.vw-activity {margin:7px 0 3px;font-weight:300;color:white}
+.vw-colour .vw-activity {color:#ffae72}
+.vw-summary {font-size:15px}
+.vw-source {border-top:1px solid #444;margin-top:6px;padding-top:4px;font-size:13px;color:#aaa}
+.vw-warning {font-size:13px}
+.vw-colour .vw-warning {color:#ffd078}
+.vw-colour .vw-value.vw-green {color:#70db99}
+.vw-colour .vw-value.vw-lime {color:#b6de73}
+.vw-colour .vw-value.vw-yellow {color:#ffda65}
+.vw-colour .vw-value.vw-orange {color:#ffa347}
+.vw-colour .vw-value.vw-red {color:#ff6961}
+.vw-colour .vw-value.vw-crimson {color:#ff4670}

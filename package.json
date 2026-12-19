@@ -1,0 +1,27 @@
+{
+  "name": "mmm-volcanowatch",
+  "version": "1.0.0",
+  "description": "Worldwide volcanic activity, ash notices and reported local alerts for MagicMirror²",
+  "author": "TouaregWarrior",
+  "license": "MIT",
+  "keywords": [
+    "volcanoes",
+    "eruptions",
+    "alerts",
+    "smithsonian"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TouaregWarrior/MMM-VolcanoWatch.git"
+  },
+  "homepage": "https://github.com/TouaregWarrior/MMM-VolcanoWatch#readme",
+  "bugs": {
+    "url": "https://github.com/TouaregWarrior/MMM-VolcanoWatch/issues"
+  }
+}
