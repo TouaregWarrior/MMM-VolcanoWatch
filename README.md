@@ -137,7 +137,7 @@ All my MagicMirror modules are developed and maintained in my spare time.
 
 ## License
 
-[MIT](LICENSE.md). Based on Dennis Rosenbaum’s MMM-Template. Report content belongs to its respective providers.
+[MIT](LICENSE.md). 
 
 ## Changelog
 
