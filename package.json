@@ -1,6 +1,7 @@
 {
   "name": "mmm-volcanowatch",
   "version": "1.0.0",
+  "type": "commonjs",
   "description": "Worldwide volcanic activity, ash notices and reported local alerts for MagicMirror²",
   "author": "TouaregWarrior",
   "license": "MIT",
