@@ -1,0 +1,67 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "MMM-VolcanoWatch configuration",
+  "type": "object",
+  "properties": {
+    "width": {
+      "type": "string",
+      "default": "450px",
+      "description": "CSS width of the module.",
+      "minLength": 1
+    },
+    "showElevation": {
+      "type": "boolean",
+      "default": true,
+      "description": "Show summit elevation."
+    },
+    "useMetric": {
+      "type": "boolean",
+      "default": true,
+      "description": "Use metric units instead of imperial units."
+    },
+    "updateInterval": {
+      "type": "integer",
+      "default": 3600000,
+      "description": "Data refresh interval in milliseconds.",
+      "minimum": 900000
+    },
+    "rotationInterval": {
+      "type": "integer",
+      "default": 15000,
+      "description": "Report rotation interval in milliseconds.",
+      "minimum": 5000
+    },
+    "showUpdateTime": {
+      "type": "boolean",
+      "default": true,
+      "description": "Show the last check time in the header."
+    },
+    "showSummary": {
+      "type": "boolean",
+      "default": true,
+      "description": "Show the report summary."
+    },
+    "useColour": {
+      "type": "boolean",
+      "default": true,
+      "description": "Enable colour highlighting."
+    },
+    "maxReportAgeDays": {
+      "type": "integer",
+      "default": 14,
+      "description": "Maximum report age in whole days before it is considered expired.",
+      "minimum": 0
+    },
+    "showAgeWarning": {
+      "type": "boolean",
+      "default": true,
+      "description": "Show warnings for expired reports."
+    },
+    "hideExpiredReports": {
+      "type": "boolean",
+      "default": false,
+      "description": "Hide reports older than the configured maximum age."
+    }
+  },
+  "additionalProperties": false
+}
